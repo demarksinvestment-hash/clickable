@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL True Remote Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="admin-screen">
+    <section class="admin-shell">
+      <section class="admin-card">
+        <h1>STYL True Remote Admin</h1>
+        <div class="step-box" id="liveStatus" style="margin-top:12px;">Waiting for Firebase connection...</div>
+
+        <div class="step-box" style="margin-top:14px;">
+          <strong>Main Remote Controls</strong>
+          <div class="admin-actions admin-actions-remote" style="margin-top:12px;">
+            <button class="admin-btn" id="remoteHomeBtn" type="button">Home / Stop Media</button>
+            <button class="admin-btn" id="remoteYoutubeBtn" type="button">YouTube</button>
+            <button class="admin-btn" id="remoteNewsBtn" type="button">News</button>
+            <button class="admin-btn" id="remoteSportsBtn" type="button">Sports</button>
+            <button class="admin-btn" id="remoteMusicBtn" type="button">Music</button>
+            <button class="admin-btn" id="remoteBookBtn" type="button">Book</button>
+            <button class="admin-btn" id="remoteVipBtn" type="button">VIP</button>
+          </div>
+          <div class="mini-help" style="margin-top:8px;">
+            These buttons control all connected tablets instantly.
+          </div>
+        </div>
+
+        <div class="step-box" style="margin-top:14px;">
+          <strong>Music Remote Modes</strong>
+          <div class="admin-actions admin-actions-remote" style="margin-top:12px;">
+            <button class="admin-btn" id="musicExecutiveBtn" type="button">Executive</button>
+            <button class="admin-btn" id="musicVibeBtn" type="button">Vibe</button>
+            <button class="admin-btn" id="musicPartyBtn" type="button">Party</button>
+            <button class="admin-btn" id="music80sBtn" type="button">R&amp;B 80s</button>
+            <button class="admin-btn" id="musicAfrobeatsBtn" type="button">Afrobeats</button>
+            <button class="admin-btn" id="musicSpotifyBtn" type="button">Spotify</button>
+          </div>
+          <div class="mini-help" style="margin-top:8px;">
+            Tap a mode and all tablets switch to Music with that mode.
+          </div>
+        </div>
+
+        <div class="step-box" style="margin-top:14px;">
+          <strong>Live Override</strong>
+          <div class="admin-grid" style="margin-top:12px;">
+            <div class="admin-field full">
+              <label>News Live Override Link</label>
+              <input id="newsLiveOverride" placeholder="Paste latest YouTube embed live link" />
+            </div>
+            <div class="admin-field full">
+              <label>Sports Live Override Link</label>
+              <input id="sportsLiveOverride" placeholder="Paste latest YouTube embed live link" />
+            </div>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" id="goLiveNewsBtn" type="button">Go Live News</button>
+            <button class="admin-btn" id="goLiveSportsBtn" type="button">Go Live Sports</button>
+            <button class="admin-btn" id="clearLiveBtn" type="button">Clear Live Override</button>
+          </div>
+          <div class="mini-help" style="margin-top:8px;">
+            Use this only for temporary live streams. Clear Live Override returns to stable sources.
+          </div>
+        </div>
+
+        <div class="step-box" style="margin-top:14px;">
+          <strong>Stable Sources</strong>
+          <div class="admin-grid" style="margin-top:12px;">
+            <div class="admin-field full"><label>Default News Link</label><input id="newsUrl" value="https://www.youtube.com/embed/lHxuE0Qf7sg?autoplay=1&mute=1&enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>Default Sports Link</label><input id="sportsUrl" value="https://www.youtube.com/embed/9Tce7rnobzA?autoplay=1&mute=1&enablejsapi=1&rel=0" /></div>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" id="saveSourcesBtn" type="button">Save Stable Sources</button>
+            <button class="admin-btn" id="copyNewsBtn" type="button">Copy News Link</button>
+            <button class="admin-btn" id="copySportsBtn" type="button">Copy Sports Link</button>
+          </div>
+        </div>
+
+        
+        <div class="step-box" style="margin-top:14px;">
+          <strong>Editable Music Links</strong>
+          <div class="admin-grid" style="margin-top:12px;">
+            <div class="admin-field full"><label>Executive Music Link</label><input id="executiveMusicUrl" value="https://www.youtube.com/embed/videoseries?list=PL8F6B0753B2CCA128&enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>Vibe Music Link</label><input id="vibeMusicUrl" value="https://www.youtube.com/embed/videoseries?list=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI&enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>Party Music Link</label><input id="partyMusicUrl" value="https://www.youtube.com/embed/videoseries?list=PLFgquLnL59amEA53azfP6qWD5F3eVQfmx&enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>R&amp;B 80s Link</label><input id="rnb80sMusicUrl" value="https://www.youtube.com/embed/3Fm8tKhqYx0?enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>Afrobeats Link</label><input id="afrobeatsMusicUrl" value="https://www.youtube.com/embed/videoseries?list=PL64A9CBCC4F3BA5B2&enablejsapi=1&rel=0" /></div>
+            <div class="admin-field full"><label>Spotify Music Link</label><input id="spotifyMusicUrl" value="https://open.spotify.com/embed/playlist/37i9dQZF1DX4UtSsGT1Sbe?utm_source=generator" /></div>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" id="saveMusicLinksBtn" type="button">Save Music Links</button>
+          </div>
+          <div class="mini-help" style="margin-top:8px;">
+            Change your music sources here instead of editing code.
+          </div>
+        </div>
+
+<div class="step-box" style="margin-top:14px;">
+          <strong>Profile Settings</strong>
+          <div class="admin-grid" style="margin-top:12px;">
+            <div class="admin-field"><label>Guest Name</label><input id="guestName" value="Guest" /></div>
+            <div class="admin-field"><label>Trip</label><input id="trip" value="Luxury Ride" /></div>
+            <div class="admin-field"><label>Chauffeur</label><input id="chauffeurName" value="Ayo" /></div>
+            <div class="admin-field"><label>Vehicle</label><input id="vehicleName" value="Chevrolet Suburban" /></div>
+            <div class="admin-field"><label>Current Music Mode</label>
+              <select id="mode">
+                <option value="executive">Executive</option>
+                <option value="vibe">Vibe</option>
+                <option value="party">Party</option>
+                <option value="rnb80s">R&amp;B 80s</option>
+                <option value="afrobeats">Afrobeats</option>
+                <option value="spotify">Spotify</option>
+              </select>
+            </div>
+            <div class="admin-field full"><label>Welcome Note</label><input id="welcomeNote" value="Your STYL luxury experience is ready." /></div>
+            <div class="admin-field full"><label>Scrolling Message</label><input id="scrollingMessage" value="Good afternoon Guest • Your STYL luxury experience is ready • Ayo is your chauffeur today • Enjoy the ride in comfort and style • Join our VIP to receive exclusive discount offers •" /></div>
+            <div class="admin-field full"><label>VIP Form Link</label><input id="vipFormUrl" value="https://stylblackcar.com/contact/" /></div>
+            <div class="admin-field full"><label>Booking Link</label><input id="bookingUrl" value="https://stylblackcar.com/" /></div>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" id="saveLiveBtn" type="button">Save Profile Settings</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="preview-card">
+        <h2>Remote Preview</h2>
+        <div class="preview-box">
+          <div><strong>Current greeting</strong></div>
+          <div id="previewGreeting">Good afternoon Guest</div>
+          <div style="margin-top:12px;"><strong>Current command</strong></div>
+          <div id="previewMode">Idle</div>
+          <div style="margin-top:12px;"><strong>Live payload</strong></div>
+          <pre class="code-box" id="jsonOutput"></pre>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="admin-firebase.js"></script>
+</body>
+</html>

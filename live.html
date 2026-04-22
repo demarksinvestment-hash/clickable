@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL Iframe Only Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="welcomeSplash" class="welcome-splash" aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-kicker">WELCOME TO</div>
+      <div class="splash-brand">STYL</div>
+      <div class="splash-sub">BLACK CAR SERVICE</div>
+      <div class="splash-tag">Ride in Style. Arrive in STYL.</div>
+    </div>
+  </div>
+
+  <main class="screen">
+    <section class="frame">
+      <header class="hero compact">
+        <div class="corner left"></div>
+        <div class="corner right"></div>
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>STYL</h1>
+        <p class="subbrand">BLACK CAR SERVICE</p>
+        <p class="tagline">Ride in Style. Arrive in STYL.</p>
+      </header>
+
+      <nav class="top-tabs">
+        <button class="tab-btn active" id="homeBtn" type="button"><span class="tab-icon">🏠</span><span class="tab-text">Home</span></button>
+        <button class="tab-btn" id="youtubeBtn" type="button"><span class="tab-icon">▶️</span><span class="tab-text">YouTube Lounge</span></button>
+        <button class="tab-btn" id="newsBtn" type="button"><span class="tab-icon">📰</span><span class="tab-text">Watch News</span></button>
+        <button class="tab-btn" id="sportsBtn" type="button"><span class="tab-icon">🏈</span><span class="tab-text">Watch Sports</span></button>
+        <button class="tab-btn" id="musicBtn" type="button"><span class="tab-icon">🎵</span><span class="tab-text">Play Music</span></button>
+        <button class="tab-btn" id="bookBtn" type="button"><span class="tab-icon">🚘</span><span class="tab-text">Book Next Ride</span></button>
+      </nav>
+
+      <section class="content">
+        <aside class="left-rail">
+          <div class="info-card">
+            <div class="info-title">STYL Smart Panel</div>
+            <div class="info-line">WiFi: <strong id="wifiName">STYL-Guest</strong></div>
+            <div class="info-line">Password: <strong id="wifiPassword">RideInSTYL</strong></div>
+            <div class="info-line">Chauffeur: <strong id="chauffeurName">Ayo</strong></div>
+            <div class="info-line">Vehicle: <strong id="vehicleName">Chevrolet Suburban</strong></div>
+          </div>
+
+          <div class="qr-panel">
+            <img src="data:image/png;base64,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" alt="Booking QR code" class="qr-image" />
+            <button class="vip-btn" id="vipBtn" type="button"><span>✨ Join Our VIP</span><span class="vip-sub">Get exclusive discount offers</span></button>
+          </div>
+
+          <div class="control-card">
+            <button class="utility-btn" id="splitToggleBtn" type="button">Split Screen</button>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <div class="panel-header">
+            <div class="panel-title-wrap">
+              <div class="panel-title" id="panelTitle">STYL Home</div>
+              <div class="panel-subtitle" id="panelSubtitle">Everything opens inside the dashboard.</div>
+            </div>
+          </div>
+
+          <div class="panel-body" id="panelBody">
+            <section id="homeView" class="view active">
+              <div class="home-screen">
+                <div class="smart-message">
+                  <div class="greeting-highlight entrance" id="greetingHighlight">Good afternoon Guest</div>
+                  <div class="smart-message-copy scroll-text-wrapper">
+                    <span class="scroll-text" id="luxuryScrollText">Good afternoon Guest • Your STYL luxury experience is ready • Ayo is your chauffeur today • Enjoy the ride in comfort and style • Join our VIP to receive exclusive discount offers •</span>
+                  </div>
+                </div>
+
+                <div class="smart-top-row">
+                  <div class="smart-card">
+                    <div class="smart-label">Greeting</div>
+                    <div class="smart-greeting" id="greetingText">Good afternoon</div>
+                    <div class="smart-sub" id="greetingSub">Your STYL luxury experience is ready.</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Local Time</div>
+                    <div class="smart-time" id="clockTime">12:00</div>
+                    <div class="smart-sub" id="clockDate">Monday, January 1</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Weather</div>
+                    <div class="smart-weather-main"><span id="weatherTemp">--</span> <span id="weatherIcon">☀️</span></div>
+                    <div class="smart-sub" id="weatherText">Loading weather...</div>
+                  </div>
+                </div>
+
+                <div class="smart-status-grid">
+                  <div class="status-card">
+                    <div class="status-label">WiFi</div>
+                    <div class="status-value" id="wifiCardName">STYL-Guest</div>
+                    <div class="status-sub" id="wifiCardPass">RideInSTYL</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Chauffeur</div>
+                    <div class="status-value" id="driverCard">Ayo</div>
+                    <div class="status-sub">Professional private service</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Vehicle</div>
+                    <div class="status-value" id="vehicleCard">Chevrolet Suburban</div>
+                    <div class="status-sub">Luxury black car fleet</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="youtubeView" class="view"><div class="embed-wrap"><iframe id="youtubeFrame" title="YouTube Lounge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></section>
+            <section id="newsView" class="view"><div class="embed-wrap"><iframe id="newsFrame" title="Watch News" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></section>
+            <section id="sportsView" class="view"><div class="embed-wrap"><iframe id="sportsFrame" title="Watch Sports" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></section>
+
+            <section id="musicView" class="view">
+              <div class="music-system">
+                <div class="music-mode-bar">
+                  <button class="music-mode-btn active" data-music-mode="executive" type="button">🎩 Executive</button>
+                  <button class="music-mode-btn" data-music-mode="vibe" type="button">🌍 Vibe</button>
+                  <button class="music-mode-btn" data-music-mode="party" type="button">🔥 Party</button>
+                  <button class="music-mode-btn" data-music-mode="rnb80s" type="button">📻 R&amp;B 80s</button>
+                  <button class="music-mode-btn" data-music-mode="afrobeats" type="button">🌍 Afrobeats</button>
+                  <button class="music-mode-btn" data-music-mode="spotify" type="button">🟢 Spotify</button>
+                </div>
+                <div class="music-panel">
+                  <div class="music-title" id="musicModeTitle">Executive Mode</div>
+                  <div class="music-copy" id="musicModeCopy">Smooth jazz, neo-soul, and refined lounge vibes for executive rides.</div>
+                  <div class="embed-wrap music-embed-wrap"><iframe id="musicFrame" title="Play Music" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                </div>
+              </div>
+            </section>
+
+            <section id="vipView" class="view"><div class="embed-wrap"><iframe id="vipFrame" title="Join Our VIP" allow="clipboard-write; web-share" allowfullscreen></iframe></div></section>
+            <section id="bookView" class="view"><div class="embed-wrap"><iframe id="bookFrame" title="Book Next Ride" allow="clipboard-write; web-share" allowfullscreen></iframe></div></section>
+          </div>
+
+          <div class="split-panel hidden" id="splitPanel">
+            <div class="split-topbar">
+              <div class="split-title">Split Screen</div>
+              <button class="mini-btn" id="closeSplitBtn" type="button">Close Split</button>
+            </div>
+            <div class="split-grid">
+              <div class="split-cell"><iframe id="splitPrimaryFrame" title="Split Primary" allowfullscreen></iframe></div>
+              <div class="split-cell"><iframe id="splitSecondaryFrame" title="Split Secondary" allowfullscreen></iframe></div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script>setTimeout(function(){var s=document.getElementById("welcomeSplash");if(s){s.style.display="none";s.classList.add("force-hide");}},3500);</script>
+  <script type="module" src="dashboard-firebase.js"></script>
+</body>
+</html>
